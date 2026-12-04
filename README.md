@@ -45,9 +45,10 @@ Nginx publishes port 80 and forwards requests to the API container; port 4000 is
 
 ## Requirements
 
-- Node.js `22.x` (declared in root and workspace package manifests; Docker and CI use Node 22).
-- pnpm `11.5.3`.
-- Docker Desktop or Docker Engine with Compose.
+- Node.js 26
+- pnpm
+- Docker Desktop or Docker Engine with Compose
+- Git
 
 ## Run locally
 

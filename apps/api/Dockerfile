@@ -1,7 +1,5 @@
-FROM node:22-alpine AS base
-ENV PNPM_HOME="/pnpm"
-ENV PATH="$PNPM_HOME:$PATH"
-RUN corepack enable && corepack prepare pnpm@11.5.3 --activate
+FROM node:26-alpine AS base
+RUN npm install -g pnpm@11.5.3
 
 WORKDIR /app
 
